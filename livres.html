@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bibliothèque - Liste des Livres</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="livres.html" style="color: yellow;">Livres</a>
+        <a href="emprunt.html">Emprunter</a>
+        <a href="emprunts.html">Emprunts</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h1>Catalogue des Livres</h1>
+        
+        <div class="book-grid">
+            <div class="book-card">
+                <h3>Clean Code</h3>
+                <p>Robert C. Martin</p>
+                <button onclick="preparerEmprunt('Clean Code')">Emprunter</button>
+            </div>
+
+            <div class="book-card">
+                <h3>Introduction à l'Algorithmique</h3>
+                <p>Thomas Cormen</p>
+                <button onclick="preparerEmprunt('Introduction à l\'Algorithmique')">Emprunter</button>
+            </div>
+
+            <div class="book-card">
+                <h3>JavaScript: The Good Parts</h3>
+                <p>Douglas Crockford</p>
+                <button onclick="preparerEmprunt('JavaScript: The Good Parts')">Emprunter</button>
+            </div>
+
+            <div class="book-card">
+                <h3>Design Patterns</h3>
+                <p>Erich Gamma</p>
+                <button onclick="preparerEmprunt('Design Patterns')">Emprunter</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
