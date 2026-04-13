@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bibliothèque - Formulaire d'emprunt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="livres.html">Livres</a>
+        <a href="emprunt.html" style="color: yellow;">Emprunter</a>
+        <a href="emprunts.html">Emprunts</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h1>Formulaire d'emprunt</h1>
+        
+        <form id="form-emprunt">
+            <label for="nom_etudiant">Nom complet de l'étudiant :</label>
+            <input type="text" id="nom_etudiant" placeholder="Ex: Chaldin Mulongo" required>
+
+            <label for="livre_titre">Titre du livre :</label>
+            <input type="text" id="livre_titre" placeholder="Titre du livre" required>
+
+            <label for="date_emprunt">Date de l'emprunt :</label>
+            <input type="date" id="date_emprunt" required>
+
+            <button type="submit">Valider l'emprunt</button>
+        </form>
+
+        <p id="confirmation-msg" style="margin-top: 20px; text-align: center; font-weight: bold;"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
